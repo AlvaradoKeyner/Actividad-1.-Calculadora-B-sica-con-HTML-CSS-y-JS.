@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image: url(https://img.freepik.com/foto-gratis/fondo-abstracto-oscuro_1048-1920.jpg?semt=ais_hybrid&w=740&q=80);
+    display: grid;
+    place-items: center;
+
+}
+
+.calculadora {
+    background-color: rgb(18, 148, 18);
+    color: antiquewhite;
+    width: 350px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);   
+    gap: .5rem;
+    box-shadow: 0 0 20px rgb(15, 158, 10);
+}
+
+.pantalla{
+    grid-column: 1 / 5;
+    background-color: black;
+    padding: 1.5rem;
+    font-size: 2rem;
+    text-align: right;
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+    font-family: monospace;
+    font-weight:  bold;
+}
+
+.bnt {
+    background-color: rgba(241, 238, 19, 0.973);
+    color: rgb(19, 19, 19);
+    border: 0;
+    padding: 1.5rem .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: .5rem;   
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.bnt:hover{
+    background-color: rgb(20, 255, 98);
+}
+
+#Cero {
+    grid-column: span 2;
+}
+
+#C {
+    background-color: rgb(158, 5, 5);
+}
+#C:hover {
+    background-color: rgb(216, 24, 11);
+}
+#Igual {
+    grid-row: span 2;
+    background-color: rgb(158, 5, 5);
+
+}
+#Igual:hover{
+    background-color: rgb(216, 24, 11);
+}
